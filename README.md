@@ -91,7 +91,7 @@ This game is licensed under Creative Commons CC-BY-NC 3.0. This game was created
 
 Science behind Buzz Life:
 
-What is obstacle avoidance in walking fly? What could be the contents of its behavior? This game is inspired by those questions in the research of obstacle avoidance in walking fruitfly [1]. Fruitfly, or just 'fly' in this game, is a tiny animal that has incredible maneuvers to be alive its unforgiving nature, including enemies, foods, and mates. In this game, you struggle life as a fly. You can be in hard mode without avoiding obstacles. That can be why flies, or the terrestrial animals needed to develop an ability of estimating future path of its pray or its predator, in other words, prediction.
+What is obstacle avoidance in walking fly? What could be the contents of its behavior? This game is inspired by those questions in the research of obstacle avoidance in walking fruitfly [1]. Fruitfly, or just 'Baz' in this game, is a tiny animal that has incredible maneuvers to be alive its unforgiving nature, including enemies, foods, and mates. In this game, you struggle life as a fly. You can be in hard mode without avoiding obstacles. That can be why flies, or the terrestrial animals needed to develop an ability of estimating the future path of its pray or its predator, in other words, the prediction.
 
 1: [Unpublished] PhD project of Kazuki Nishimura, Yanagihara Lab, UTokyo, Japan.
 
@@ -172,7 +172,7 @@ Buzz Studio
 
 ゲームの背後にある科学: 
 
-BuzzLifeは歩行行動中のショウジョウバエが行う障害物回避行動を題材にしたゲームです。ショウジョウバエは体長3mmほどの小さなハエでありながら、昆虫においては進化的に最も発達した脳-胸腹部神経節（哺乳類の脊髄に相当）構造をもつ。その0.3mmほどの脳が行う神経計算能力は天敵、食物、同種のメスを見つけ、適切な行動を取ることを可能にする。この生物に魅せられた本ゲームのサイエンティストは、彼らが行う多様な行動のうち、障害物回避を主題として博士論文[1]を執筆している。BuzzLifeにおいては筆者が知る限りのショウジョウバエの行動を可能な限りディベロッパーらに無理を言って再現してもらった。BuzzLife、ぜひお楽しみください。（2026年11月）
+BuzzLifeは歩行行動中のショウジョウバエが行う障害物回避行動を題材にしたゲームです。ショウジョウバエは体長3mmほどの小さなハエでありながら、昆虫においては進化的に最も発達した脳-胸腹部神経節（哺乳類の脊髄に相当）構造をもちます。その0.3mmほどの脳が行う神経計算能力は天敵、食物、同種のメスを見つけ、適切な行動を取ることを可能にします。この生物に魅せられた本ゲームのサイエンティストは、彼らが行う多様な行動のうち、障害物回避を主題として博士論文[1]を執筆しています。BuzzLifeにおいては筆者が知る限りのショウジョウバエの行動を可能な限りディベロッパーらに無理を言って再現してもらいました。BuzzLife、ぜひお楽しみください。（2026年11月）
 
 1: (未発表) 博士論文、西村和貴、柳原研究室、東京大学、日本
 
